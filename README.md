@@ -112,7 +112,7 @@ GitHub: [Devanshtrip112221](https://github.com/Devanshtrip112221)
 
 
 
-<img width="720" height="1544" alt="image" src="https://github.com/user-attachments/assets/9fd95557-bbb6-4cb8-a441-a0dcc6987abe" />
-<img width="720" height="1544" alt="image" src="https://github.com/user-attachments/assets/623f27c4-3854-477e-877c-c8de4edb5bb0" /><img width="720" height="1544" alt="image" src="https://github.com/user-attachments/assets/96b56c28-88a6-4055-8190-7cedc26f0c6a" />
-<img width="720" height="1544" alt="image" src="https://github.com/user-attachments/assets/ab4a3f82-886e-4155-a6f7-9968153b5802" />
+<img width="620" height="900" alt="image" src="https://github.com/user-attachments/assets/9fd95557-bbb6-4cb8-a441-a0dcc6987abe" />
+<img width="620" height="900" alt="image" src="https://github.com/user-attachments/assets/623f27c4-3854-477e-877c-c8de4edb5bb0" /><img width="720" height="1544" alt="image" src="https://github.com/user-attachments/assets/96b56c28-88a6-4055-8190-7cedc26f0c6a" />
+<img width="620" height="900" alt="image" src="https://github.com/user-attachments/assets/ab4a3f82-886e-4155-a6f7-9968153b5802" />
 
